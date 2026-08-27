@@ -36,13 +36,6 @@ The notebook also demonstrates:
 - Changing list elements inside a loop.
 - Using `enumerate()` to access both an index and its corresponding element.
 
-Example:
-
-```python
-for i, square in enumerate(squares):
-    print(i, square)
-```
-
 ### 3. `while` Loops
 
 A `while` loop repeatedly executes a block of code while a specified condition remains `True`.
