@@ -79,8 +79,8 @@ You can also use VS Code with Jupyter support or Google Colab.
 Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd <repository-directory>
+git clone https://github.com/mwchuchu/Loops-Python
+cd Loops-Python
 ```
 
 Launch Jupyter Notebook:
